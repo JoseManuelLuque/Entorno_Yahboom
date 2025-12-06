@@ -1,0 +1,47 @@
+[3.883s] Invoking command in '/home/yahboom/yahboomcar_ws/src/champ/yahboom_base': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/yahboom_base/prefix_override:/home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/yahboom_base build --build-base /home/yahboom/yahboomcar_ws/build/yahboom_base/build install --record /home/yahboom/yahboomcar_ws/build/yahboom_base/install.log --install-scripts $base/lib/yahboom_base --single-version-externally-managed install_data
+[4.439s] running egg_info
+[4.440s] creating ../../../build/yahboom_base/yahboom_base.egg-info
+[4.441s] writing ../../../build/yahboom_base/yahboom_base.egg-info/PKG-INFO
+[4.441s] writing dependency_links to ../../../build/yahboom_base/yahboom_base.egg-info/dependency_links.txt
+[4.441s] writing entry points to ../../../build/yahboom_base/yahboom_base.egg-info/entry_points.txt
+[4.448s] writing requirements to ../../../build/yahboom_base/yahboom_base.egg-info/requires.txt
+[4.458s] writing top-level names to ../../../build/yahboom_base/yahboom_base.egg-info/top_level.txt
+[4.458s] writing manifest file '../../../build/yahboom_base/yahboom_base.egg-info/SOURCES.txt'
+[4.462s] reading manifest file '../../../build/yahboom_base/yahboom_base.egg-info/SOURCES.txt'
+[4.463s] writing manifest file '../../../build/yahboom_base/yahboom_base.egg-info/SOURCES.txt'
+[4.464s] running build
+[4.465s] running build_py
+[4.466s] creating /home/yahboom/yahboomcar_ws/build/yahboom_base/build
+[4.467s] creating /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib
+[4.467s] creating /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.468s] copying yahboom_base/control_test.py -> /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.468s] copying yahboom_base/__init__.py -> /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.474s] copying yahboom_base/base.py -> /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.474s] copying yahboom_base/ref.py -> /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.487s] copying yahboom_base/publisher_member_function.py -> /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base
+[4.487s] running install
+[4.488s] running install_lib
+[4.491s] creating /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.491s] copying /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base/control_test.py -> /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.492s] copying /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base/__init__.py -> /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.492s] copying /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base/base.py -> /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.500s] copying /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base/ref.py -> /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.520s] copying /home/yahboom/yahboomcar_ws/build/yahboom_base/build/lib/yahboom_base/publisher_member_function.py -> /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base
+[4.535s] byte-compiling /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base/control_test.py to control_test.cpython-310.pyc
+[4.536s] byte-compiling /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base/__init__.py to __init__.cpython-310.pyc
+[4.544s] byte-compiling /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base/base.py to base.cpython-310.pyc
+[4.545s] byte-compiling /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base/ref.py to ref.cpython-310.pyc
+[4.557s] byte-compiling /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base/publisher_member_function.py to publisher_member_function.cpython-310.pyc
+[4.559s] running install_data
+[4.560s] creating /home/yahboom/yahboomcar_ws/install/yahboom_base/share/ament_index
+[4.561s] creating /home/yahboom/yahboomcar_ws/install/yahboom_base/share/ament_index/resource_index
+[4.561s] creating /home/yahboom/yahboomcar_ws/install/yahboom_base/share/ament_index/resource_index/packages
+[4.562s] copying resource/yahboom_base -> /home/yahboom/yahboomcar_ws/install/yahboom_base/share/ament_index/resource_index/packages
+[4.562s] copying package.xml -> /home/yahboom/yahboomcar_ws/install/yahboom_base/share/yahboom_base
+[4.563s] running install_egg_info
+[4.565s] Copying ../../../build/yahboom_base/yahboom_base.egg-info to /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages/yahboom_base-0.0.0-py3.10.egg-info
+[4.592s] running install_scripts
+[5.035s] Installing base script to /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/yahboom_base
+[5.036s] Installing talker script to /home/yahboom/yahboomcar_ws/install/yahboom_base/lib/yahboom_base
+[5.036s] writing list of installed files to '/home/yahboom/yahboomcar_ws/build/yahboom_base/install.log'
+[5.431s] Invoked command in '/home/yahboom/yahboomcar_ws/src/champ/yahboom_base' returned '0': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/yahboom_base/prefix_override:/home/yahboom/yahboomcar_ws/install/yahboom_base/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../../build/yahboom_base build --build-base /home/yahboom/yahboomcar_ws/build/yahboom_base/build install --record /home/yahboom/yahboomcar_ws/build/yahboom_base/install.log --install-scripts $base/lib/yahboom_base --single-version-externally-managed install_data

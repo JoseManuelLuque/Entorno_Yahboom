@@ -1,0 +1,24 @@
+[ 85%] Built target yahboom_dog_node_lib
+[100%] Built target turtlebot3_ros
+-- Install configuration: ""
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/burger.yaml
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/waffle_pi.yaml
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/waffle.yaml
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/lib/yahboom_dog_node/turtlebot3_ros
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/package_run_dependencies/yahboom_dog_node
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/parent_prefix_path/yahboom_dog_node
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/ament_prefix_path.sh
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/path.sh
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/path.dsv
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.bash
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.sh
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.zsh
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.dsv
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/package.dsv
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/packages/yahboom_dog_node
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/yahboom_dog_nodeConfig.cmake
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/yahboom_dog_nodeConfig-version.cmake
+-- Up-to-date: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/package.xml

@@ -1,0 +1,35 @@
+[0.606s] Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs -- -j4 -l4
+[0.779s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_generator_c[0m
+[0.870s] [ 11%] Built target yahboom_dog_msgs__rosidl_generator_c
+[0.915s] [ 11%] Built target ament_cmake_python_copy_yahboom_dog_msgs
+[0.919s] [ 12%] Built target yahboom_dog_msgs__cpp
+[0.930s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_c[0m
+[0.933s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c[0m
+[1.012s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_c[0m
+[1.015s] [ 23%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_c
+[1.035s] [ 35%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c
+[1.113s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_cpp[0m
+[1.130s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[1.171s] [ 46%] Built target yahboom_dog_msgs__rosidl_typesupport_c
+[1.257s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_cpp[0m
+[1.263s] [ 57%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_cpp
+[1.309s] [ 69%] Built target yahboom_dog_msgs__rosidl_typesupport_cpp
+[1.379s] [ 80%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_cpp
+[1.513s] [ 80%] Built target yahboom_dog_msgs
+[1.678s] [ 81%] Built target yahboom_dog_msgs__py
+[1.732s] running egg_info
+[1.734s] writing yahboom_dog_msgs.egg-info/PKG-INFO
+[1.734s] writing dependency_links to yahboom_dog_msgs.egg-info/dependency_links.txt
+[1.735s] writing top-level names to yahboom_dog_msgs.egg-info/top_level.txt
+[1.737s] reading manifest file 'yahboom_dog_msgs.egg-info/SOURCES.txt'
+[1.737s] writing manifest file 'yahboom_dog_msgs.egg-info/SOURCES.txt'
+[1.797s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_generator_py[0m
+[1.919s] [ 81%] Built target ament_cmake_python_build_yahboom_dog_msgs_egg
+[1.923s] [ 91%] Built target yahboom_dog_msgs__rosidl_generator_py
+[2.002s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[2.006s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[2.030s] [35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_c__pyext[0m
+[2.090s] [ 94%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_c__pyext
+[2.147s] [100%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.151s] [100%] Built target yahboom_dog_msgs__rosidl_typesupport_c__pyext
+[2.215s] Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs -- -j4 -l4

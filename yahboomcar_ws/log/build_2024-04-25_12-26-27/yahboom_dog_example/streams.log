@@ -1,0 +1,24 @@
+[1.564s] Invoking command in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/yahboom_dog_example/prefix_override:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/yahboom_dog_example build --build-base /home/yahboom/yahboomcar_ws/build/yahboom_dog_example/build install --record /home/yahboom/yahboomcar_ws/build/yahboom_dog_example/install.log --single-version-externally-managed install_data
+[2.283s] running egg_info
+[2.284s] writing ../../build/yahboom_dog_example/turtlebot3_example.egg-info/PKG-INFO
+[2.284s] writing dependency_links to ../../build/yahboom_dog_example/turtlebot3_example.egg-info/dependency_links.txt
+[2.285s] writing entry points to ../../build/yahboom_dog_example/turtlebot3_example.egg-info/entry_points.txt
+[2.285s] writing requirements to ../../build/yahboom_dog_example/turtlebot3_example.egg-info/requires.txt
+[2.285s] writing top-level names to ../../build/yahboom_dog_example/turtlebot3_example.egg-info/top_level.txt
+[2.287s] reading manifest file '../../build/yahboom_dog_example/turtlebot3_example.egg-info/SOURCES.txt'
+[2.291s] writing manifest file '../../build/yahboom_dog_example/turtlebot3_example.egg-info/SOURCES.txt'
+[2.291s] running build
+[2.291s] running build_py
+[2.292s] running install
+[2.292s] running install_lib
+[2.294s] running install_data
+[2.294s] running install_egg_info
+[2.300s] removing '/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/python3.10/site-packages/turtlebot3_example-2.1.5-py3.10.egg-info' (and everything under it)
+[2.301s] Copying ../../build/yahboom_dog_example/turtlebot3_example.egg-info to /home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/python3.10/site-packages/turtlebot3_example-2.1.5-py3.10.egg-info
+[2.301s] running install_scripts
+[2.377s] Installing turtlebot3_obstacle_detection script to /home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/turtlebot3_example
+[2.377s] Installing turtlebot3_patrol_client script to /home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/turtlebot3_example
+[2.379s] Installing turtlebot3_patrol_server script to /home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/turtlebot3_example
+[2.381s] Installing turtlebot3_position_control script to /home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/turtlebot3_example
+[2.383s] writing list of installed files to '/home/yahboom/yahboomcar_ws/build/yahboom_dog_example/install.log'
+[2.460s] Invoked command in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example' returned '0': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/yahboom_dog_example/prefix_override:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/yahboom_dog_example build --build-base /home/yahboom/yahboomcar_ws/build/yahboom_dog_example/build install --record /home/yahboom/yahboomcar_ws/build/yahboom_dog_example/install.log --single-version-externally-managed install_data

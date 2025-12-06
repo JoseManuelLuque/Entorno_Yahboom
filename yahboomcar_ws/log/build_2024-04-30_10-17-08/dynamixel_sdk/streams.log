@@ -1,0 +1,41 @@
+[0.376s] Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk -- -j4 -l4
+[1.204s] [100%] Built target dynamixel_sdk
+[1.310s] Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk -- -j4 -l4
+[2.932s] Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk
+[3.055s] -- Install configuration: ""
+[3.055s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include/
+[3.057s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk
+[3.064s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol1_packet_handler.h
+[3.064s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_write.h
+[3.065s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol2_packet_handler.h
+[3.065s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/packet_handler.h
+[3.066s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/dynamixel_sdk.h
+[3.066s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_read.h
+[3.066s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler.h
+[3.067s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_write.h
+[3.067s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_read.h
+[3.073s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_mac.h
+[3.073s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_linux.h
+[3.074s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_windows.h
+[3.074s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_arduino.h
+[3.105s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib/libdynamixel_sdk.so
+[3.111s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.sh
+[3.126s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.dsv
+[3.127s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/ament_index/resource_index/package_run_dependencies/dynamixel_sdk
+[3.129s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/ament_index/resource_index/parent_prefix_path/dynamixel_sdk
+[3.129s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.sh
+[3.130s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.dsv
+[3.132s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.sh
+[3.132s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.dsv
+[3.132s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.bash
+[3.132s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.sh
+[3.133s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.zsh
+[3.133s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.dsv
+[3.133s] -- Installing: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.dsv
+[3.142s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/ament_index/resource_index/packages/dynamixel_sdk
+[3.144s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.146s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[3.148s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig.cmake
+[3.148s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig-version.cmake
+[3.149s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.xml
+[3.154s] Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk

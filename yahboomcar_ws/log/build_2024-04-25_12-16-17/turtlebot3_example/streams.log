@@ -1,0 +1,89 @@
+[1.533s] Invoking command in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/turtlebot3_example/prefix_override:/home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/turtlebot3_example build --build-base /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build install --record /home/yahboom/yahboomcar_ws/build/turtlebot3_example/install.log --single-version-externally-managed install_data
+[2.016s] running egg_info
+[2.017s] creating ../../build/turtlebot3_example/turtlebot3_example.egg-info
+[2.017s] writing ../../build/turtlebot3_example/turtlebot3_example.egg-info/PKG-INFO
+[2.018s] writing dependency_links to ../../build/turtlebot3_example/turtlebot3_example.egg-info/dependency_links.txt
+[2.018s] writing entry points to ../../build/turtlebot3_example/turtlebot3_example.egg-info/entry_points.txt
+[2.018s] writing requirements to ../../build/turtlebot3_example/turtlebot3_example.egg-info/requires.txt
+[2.018s] writing top-level names to ../../build/turtlebot3_example/turtlebot3_example.egg-info/top_level.txt
+[2.018s] writing manifest file '../../build/turtlebot3_example/turtlebot3_example.egg-info/SOURCES.txt'
+[2.019s] reading manifest file '../../build/turtlebot3_example/turtlebot3_example.egg-info/SOURCES.txt'
+[2.023s] writing manifest file '../../build/turtlebot3_example/turtlebot3_example.egg-info/SOURCES.txt'
+[2.024s] running build
+[2.024s] running build_py
+[2.025s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build
+[2.025s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib
+[2.025s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example
+[2.025s] copying yahboom_dog_example/__init__.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example
+[2.025s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control
+[2.025s] copying yahboom_dog_example/turtlebot3_position_control/turtlebot3_path.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control
+[2.026s] copying yahboom_dog_example/turtlebot3_position_control/turtlebot3_position_control.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control
+[2.026s] copying yahboom_dog_example/turtlebot3_position_control/__init__.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control
+[2.026s] copying yahboom_dog_example/turtlebot3_position_control/main.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control
+[2.027s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.027s] copying yahboom_dog_example/turtlebot3_obstacle_detection/turtlebot3_obstacle_detection.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.027s] copying yahboom_dog_example/turtlebot3_obstacle_detection/__init__.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.027s] copying yahboom_dog_example/turtlebot3_obstacle_detection/main.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.027s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server
+[2.027s] copying yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_path.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server
+[2.030s] copying yahboom_dog_example/turtlebot3_patrol_server/__init__.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server
+[2.030s] copying yahboom_dog_example/turtlebot3_patrol_server/main.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server
+[2.030s] copying yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_patrol_server.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server
+[2.031s] creating /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client
+[2.033s] copying yahboom_dog_example/turtlebot3_patrol_client/turtlebot3_patrol_client.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client
+[2.033s] copying yahboom_dog_example/turtlebot3_patrol_client/__init__.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client
+[2.034s] copying yahboom_dog_example/turtlebot3_patrol_client/main.py -> /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client
+[2.037s] running install
+[2.039s] running install_lib
+[2.043s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example
+[2.045s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control
+[2.046s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control/turtlebot3_path.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control
+[2.047s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control/turtlebot3_position_control.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control
+[2.048s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control/__init__.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control
+[2.049s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_position_control/main.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control
+[2.050s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/__init__.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example
+[2.050s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.050s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection/turtlebot3_obstacle_detection.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.051s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection/__init__.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.052s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_obstacle_detection/main.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection
+[2.052s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server
+[2.053s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_path.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server
+[2.054s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server/__init__.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server
+[2.054s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server/main.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server
+[2.054s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_patrol_server.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server
+[2.055s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client
+[2.055s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client/turtlebot3_patrol_client.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client
+[2.056s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client/__init__.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client
+[2.056s] copying /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build/lib/yahboom_dog_example/turtlebot3_patrol_client/main.py -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client
+[2.060s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control/turtlebot3_path.py to turtlebot3_path.cpython-310.pyc
+[2.063s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control/turtlebot3_position_control.py to turtlebot3_position_control.cpython-310.pyc
+[2.065s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control/__init__.py to __init__.cpython-310.pyc
+[2.065s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_position_control/main.py to main.cpython-310.pyc
+[2.066s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/__init__.py to __init__.cpython-310.pyc
+[2.067s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection/turtlebot3_obstacle_detection.py to turtlebot3_obstacle_detection.cpython-310.pyc
+[2.068s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection/__init__.py to __init__.cpython-310.pyc
+[2.068s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_obstacle_detection/main.py to main.cpython-310.pyc
+[2.069s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_path.py to turtlebot3_path.cpython-310.pyc
+[2.069s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server/__init__.py to __init__.cpython-310.pyc
+[2.069s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server/main.py to main.cpython-310.pyc
+[2.070s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_server/turtlebot3_patrol_server.py to turtlebot3_patrol_server.cpython-310.pyc
+[2.072s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client/turtlebot3_patrol_client.py to turtlebot3_patrol_client.cpython-310.pyc
+[2.073s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client/__init__.py to __init__.cpython-310.pyc
+[2.073s] byte-compiling /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/yahboom_dog_example/turtlebot3_patrol_client/main.py to main.cpython-310.pyc
+[2.074s] running install_data
+[2.074s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share
+[2.074s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/ament_index
+[2.075s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/ament_index/resource_index
+[2.075s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/ament_index/resource_index/packages
+[2.075s] copying resource/turtlebot3_example -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/ament_index/resource_index/packages
+[2.076s] creating /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/turtlebot3_example
+[2.076s] copying package.xml -> /home/yahboom/yahboomcar_ws/install/turtlebot3_example/share/turtlebot3_example
+[2.076s] running install_egg_info
+[2.080s] Copying ../../build/turtlebot3_example/turtlebot3_example.egg-info to /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages/turtlebot3_example-2.1.5-py3.10.egg-info
+[2.081s] running install_scripts
+[2.113s] Installing turtlebot3_obstacle_detection script to /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/turtlebot3_example
+[2.114s] Installing turtlebot3_patrol_client script to /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/turtlebot3_example
+[2.114s] Installing turtlebot3_patrol_server script to /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/turtlebot3_example
+[2.114s] Installing turtlebot3_position_control script to /home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/turtlebot3_example
+[2.115s] writing list of installed files to '/home/yahboom/yahboomcar_ws/build/turtlebot3_example/install.log'
+[2.169s] Invoked command in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example' returned '0': PYTHONPATH=/home/yahboom/yahboomcar_ws/build/turtlebot3_example/prefix_override:/home/yahboom/yahboomcar_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/turtlebot3_example build --build-base /home/yahboom/yahboomcar_ws/build/turtlebot3_example/build install --record /home/yahboom/yahboomcar_ws/build/turtlebot3_example/install.log --single-version-externally-managed install_data

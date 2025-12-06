@@ -1,0 +1,33 @@
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_generator_c[0m
+[ 11%] Built target yahboom_dog_msgs__rosidl_generator_c
+[ 11%] Built target ament_cmake_python_copy_yahboom_dog_msgs
+[ 12%] Built target yahboom_dog_msgs__cpp
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_c[0m
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c[0m
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_c[0m
+[ 23%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_c
+[ 35%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[ 46%] Built target yahboom_dog_msgs__rosidl_typesupport_c
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_cpp[0m
+[ 57%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_cpp
+[ 69%] Built target yahboom_dog_msgs__rosidl_typesupport_cpp
+[ 80%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_cpp
+[ 80%] Built target yahboom_dog_msgs
+[ 81%] Built target yahboom_dog_msgs__py
+running egg_info
+writing yahboom_dog_msgs.egg-info/PKG-INFO
+writing dependency_links to yahboom_dog_msgs.egg-info/dependency_links.txt
+writing top-level names to yahboom_dog_msgs.egg-info/top_level.txt
+reading manifest file 'yahboom_dog_msgs.egg-info/SOURCES.txt'
+writing manifest file 'yahboom_dog_msgs.egg-info/SOURCES.txt'
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_generator_py[0m
+[ 81%] Built target ament_cmake_python_build_yahboom_dog_msgs_egg
+[ 91%] Built target yahboom_dog_msgs__rosidl_generator_py
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_msgs__rosidl_typesupport_c__pyext[0m
+[ 94%] Built target yahboom_dog_msgs__rosidl_typesupport_introspection_c__pyext
+[100%] Built target yahboom_dog_msgs__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target yahboom_dog_msgs__rosidl_typesupport_c__pyext

@@ -1,0 +1,14 @@
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/devices/sound.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Kyahboom_dog_node/devices/sound.hpp: No such file or directory
+   17 | #include [01;31m[K"yahboom_dog_node/devices/sound.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/yahboom_dog_node_lib.dir/build.make:90: CMakeFiles/yahboom_dog_node_lib.dir/src/devices/sound.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/turtlebot3.cpp:17[m[K:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/turtlebot3_node/turtlebot3.hpp:37:10:[m[K [01;31m[Kfatal error: [m[Kturtlebot3_msgs/msg/sensor_state.hpp: No such file or directory
+   37 | #include [01;31m[K<turtlebot3_msgs/msg/sensor_state.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/yahboom_dog_node_lib.dir/build.make:160: CMakeFiles/yahboom_dog_node_lib.dir/src/turtlebot3.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/yahboom_dog_node_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,9 @@
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Velocities.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/PID.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Imu.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Point.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/PointArray.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Joints.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Contacts.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/ContactsStamped.idl
+/home/yahboom/yahboomcar_ws/build/champ_msgs/rosidl_adapter/champ_msgs:msg/Pose.idl

@@ -1,0 +1,994 @@
+[0.189s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.189s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x78a19d2552d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78a19d254dc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78a19d254dc0>>)
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.447s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.447s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/yahboom/yahboomcar_ws'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.447s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ignore', 'ignore_ament_install']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore_ament_install'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_pkg']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_pkg'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_meta']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_meta'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ros']
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ros'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['cmake', 'python']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'cmake'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['python_setup_py']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python_setup_py'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['ignore', 'ignore_ament_install']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'ignore'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'ignore_ament_install'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['colcon_pkg']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'colcon_pkg'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['colcon_meta']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'colcon_meta'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['ros']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'ros'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['cmake', 'python']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'cmake'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'python'
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extensions ['python_setup_py']
+[0.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ) by extension 'python_setup_py'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extensions ['ignore', 'ignore_ament_install']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extension 'ignore'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extension 'ignore_ament_install'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extensions ['colcon_pkg']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extension 'colcon_pkg'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extensions ['colcon_meta']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extension 'colcon_meta'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extensions ['ros']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ) by extension 'ros'
+[0.471s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ' with type 'ros.ament_cmake' and name 'champ'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extensions ['ignore', 'ignore_ament_install']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extension 'ignore'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extension 'ignore_ament_install'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extensions ['colcon_pkg']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extension 'colcon_pkg'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extensions ['colcon_meta']
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extension 'colcon_meta'
+[0.473s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extensions ['ros']
+[0.474s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_base) by extension 'ros'
+[0.475s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_base' with type 'ros.ament_cmake' and name 'champ_base'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extension 'ignore'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extension 'ignore_ament_install'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extensions ['colcon_pkg']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extension 'colcon_pkg'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extensions ['colcon_meta']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extension 'colcon_meta'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extensions ['ros']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_bringup) by extension 'ros'
+[0.476s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_bringup' with type 'ros.ament_cmake' and name 'champ_bringup'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extensions ['ignore', 'ignore_ament_install']
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extension 'ignore'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extension 'ignore_ament_install'
+[0.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extensions ['colcon_pkg']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extension 'colcon_pkg'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extension 'colcon_meta'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extensions ['ros']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_config) by extension 'ros'
+[0.477s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_config' with type 'ros.ament_cmake' and name 'champ_config'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extensions ['ignore', 'ignore_ament_install']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extension 'ignore'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extension 'ignore_ament_install'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extensions ['colcon_pkg']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extension 'colcon_pkg'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extensions ['colcon_meta']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extension 'colcon_meta'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extensions ['ros']
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_description) by extension 'ros'
+[0.478s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_description' with type 'ros.ament_cmake' and name 'champ_description'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extension 'ignore'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extension 'ignore_ament_install'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extensions ['colcon_pkg']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extension 'colcon_pkg'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extensions ['colcon_meta']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extension 'colcon_meta'
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extensions ['ros']
+[0.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_msgs) by extension 'ros'
+[0.478s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_msgs' with type 'ros.ament_cmake' and name 'champ_msgs'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extension 'ignore'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extension 'ignore_ament_install'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extensions ['colcon_pkg']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extension 'colcon_pkg'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extensions ['colcon_meta']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extension 'colcon_meta'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extensions ['ros']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/champ_navigation) by extension 'ros'
+[0.479s] DEBUG:colcon.colcon_core.package_identification:Package 'src/champ/champ_navigation' with type 'ros.ament_cmake' and name 'champ_navigation'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'ignore'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'ignore_ament_install'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['colcon_pkg']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'colcon_pkg'
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['colcon_meta']
+[0.479s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'colcon_meta'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['ros']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'ros'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['cmake', 'python']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'cmake'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'python'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extensions ['python_setup_py']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs) by extension 'python_setup_py'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['ignore', 'ignore_ament_install']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'ignore'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'ignore_ament_install'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['colcon_pkg']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'colcon_pkg'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['colcon_meta']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'colcon_meta'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['ros']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'ros'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['cmake', 'python']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'cmake'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'python'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extensions ['python_setup_py']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/champ/docs/images) by extension 'python_setup_py'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extensions ['ignore', 'ignore_ament_install']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extension 'ignore'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extension 'ignore_ament_install'
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extensions ['colcon_pkg']
+[0.480s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extension 'colcon_pkg'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extensions ['colcon_meta']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extension 'colcon_meta'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extensions ['ros']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog) by extension 'ros'
+[0.481s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog' with type 'ros.ament_cmake' and name 'yahboom_dog'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['ignore', 'ignore_ament_install']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'ignore'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'ignore_ament_install'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['colcon_pkg']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'colcon_pkg'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['colcon_meta']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'colcon_meta'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['ros']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'ros'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['cmake', 'python']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'cmake'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'python'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extensions ['python_setup_py']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK) by extension 'python_setup_py'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk) by extension 'ros'
+[0.483s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_DynamixelSDK/dynamixel_sdk' with type 'ros.ament_cmake' and name 'dynamixel_sdk'
+[0.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extension 'ignore'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extension 'ignore_ament_install'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extensions ['colcon_pkg']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extension 'colcon_pkg'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extensions ['colcon_meta']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extension 'colcon_meta'
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extensions ['ros']
+[0.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces) by extension 'ros'
+[0.487s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces' with type 'ros.ament_cmake' and name 'dynamixel_sdk_custom_interfaces'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extension 'ignore'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extension 'ignore_ament_install'
+[0.487s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extension 'colcon_pkg'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extensions ['colcon_meta']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extension 'colcon_meta'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extensions ['ros']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples) by extension 'ros'
+[0.488s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples' with type 'ros.ament_cmake' and name 'dynamixel_sdk_examples'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extension 'ignore_ament_install'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extensions ['colcon_pkg']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extension 'colcon_pkg'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extensions ['colcon_meta']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extension 'colcon_meta'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extensions ['ros']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_bringup) by extension 'ros'
+[0.490s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_bringup' with type 'ros.ament_cmake' and name 'yahboom_dog_bringup'
+[0.490s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extensions ['ignore', 'ignore_ament_install']
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extension 'ignore'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extension 'ignore_ament_install'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extensions ['colcon_pkg']
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extension 'colcon_pkg'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extensions ['colcon_meta']
+[0.493s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extension 'colcon_meta'
+[0.493s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extensions ['ros']
+[0.493s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_cartograph) by extension 'ros'
+[0.494s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_cartograph' with type 'ros.ament_cmake' and name 'yahboom_dog_cartographer'
+[0.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extensions ['ignore', 'ignore_ament_install']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extension 'ignore'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extension 'ignore_ament_install'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extensions ['colcon_pkg']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extension 'colcon_pkg'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extensions ['colcon_meta']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extension 'colcon_meta'
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extensions ['ros']
+[0.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_example) by extension 'ros'
+[0.496s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_example' with type 'ros.ament_python' and name 'yahboom_dog_example'
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extension 'ignore'
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extension 'ignore_ament_install'
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extensions ['colcon_pkg']
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extension 'colcon_pkg'
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extensions ['colcon_meta']
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extension 'colcon_meta'
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extensions ['ros']
+[0.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_msgs) by extension 'ros'
+[0.497s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_msgs' with type 'ros.ament_cmake' and name 'yahboom_dog_msgs'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extension 'ignore'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extension 'ignore_ament_install'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extensions ['colcon_pkg']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extension 'colcon_pkg'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extensions ['colcon_meta']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extension 'colcon_meta'
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extensions ['ros']
+[0.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_nav) by extension 'ros'
+[0.498s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_nav' with type 'ros.ament_cmake' and name 'yahboom_dog_nav'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extensions ['ignore', 'ignore_ament_install']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extension 'ignore'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extension 'ignore_ament_install'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extensions ['colcon_pkg']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extension 'colcon_pkg'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extensions ['colcon_meta']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extension 'colcon_meta'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extensions ['ros']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_navigation2) by extension 'ros'
+[0.498s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_navigation2' with type 'ros.ament_cmake' and name 'yahboom_dog_navigation2'
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extensions ['ignore', 'ignore_ament_install']
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extension 'ignore'
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extension 'ignore_ament_install'
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extensions ['colcon_pkg']
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extension 'colcon_pkg'
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extensions ['colcon_meta']
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extension 'colcon_meta'
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extensions ['ros']
+[0.520s] Level 1:colcon.colcon_core.package_identification:_identify(src/yahboom_dog_node) by extension 'ros'
+[0.522s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yahboom_dog_node' with type 'ros.ament_cmake' and name 'yahboom_dog_node'
+[0.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.574s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/yahboom/gmapping_ws/install
+[0.576s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 76 installed packages in /home/yahboom/cartoros2/install
+[0.577s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 18 installed packages in /home/yahboom/yahboomcar_ws/install
+[0.578s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 343 installed packages in /opt/ros/humble
+[0.581s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.644s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'dynamixel_sdk' is in: /home/yahboom/cartoros2/install/dynamixel_sdk, /home/yahboom/yahboomcar_ws/install/dynamixel_sdk
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding dynamixel_sdk
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_args' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_target' from command line to 'None'
+[0.645s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_clean_cache' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_clean_first' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'cmake_force_configure' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'ament_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'catkin_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.646s] DEBUG:colcon.colcon_core.verb:Building package 'champ' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ', 'symlink_install': False, 'test_result_base': None}
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_target' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.646s] DEBUG:colcon.colcon_core.verb:Building package 'champ_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_config', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_config', 'symlink_install': False, 'test_result_base': None}
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_target' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.646s] Level 5:colcon.colcon_core.verb:set package 'champ_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.646s] DEBUG:colcon.colcon_core.verb:Building package 'champ_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_description', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_description', 'symlink_install': False, 'test_result_base': None}
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_target' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.647s] DEBUG:colcon.colcon_core.verb:Building package 'champ_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_msgs', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_target' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'champ_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.647s] DEBUG:colcon.colcon_core.verb:Building package 'champ_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_navigation', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_args' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_target' from command line to 'None'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.647s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.648s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk', 'symlink_install': False, 'test_result_base': None}
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.648s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_sdk_custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_target' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.648s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.648s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_args' from command line to 'None'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_target' from command line to 'None'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_clean_cache' from command line to 'False'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_clean_first' from command line to 'False'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'cmake_force_configure' from command line to 'False'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'ament_cmake_args' from command line to 'None'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.649s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_cartographer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.649s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_cartographer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_cartograph', 'symlink_install': False, 'test_result_base': None}
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_args' from command line to 'None'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_target' from command line to 'None'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_clean_cache' from command line to 'False'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_clean_first' from command line to 'False'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'cmake_force_configure' from command line to 'False'
+[0.650s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'ament_cmake_args' from command line to 'None'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'catkin_cmake_args' from command line to 'None'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.651s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_example', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example', 'symlink_install': False, 'test_result_base': None}
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_args' from command line to 'None'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_target' from command line to 'None'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.651s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.652s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_args' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_target' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_clean_cache' from command line to 'False'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_clean_first' from command line to 'False'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'cmake_force_configure' from command line to 'False'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'ament_cmake_args' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'catkin_cmake_args' from command line to 'None'
+[0.652s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_nav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.652s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_nav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_nav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_nav', 'symlink_install': False, 'test_result_base': None}
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_args' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_target' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_navigation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.653s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_navigation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_navigation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_navigation2', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_navigation2', 'symlink_install': False, 'test_result_base': None}
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_args' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_target' from command line to 'None'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_clean_cache' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_clean_first' from command line to 'False'
+[0.653s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'cmake_force_configure' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'ament_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'catkin_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'champ_base' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.654s] DEBUG:colcon.colcon_core.verb:Building package 'champ_base' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_base', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_base', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_base', 'symlink_install': False, 'test_result_base': None}
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_target' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_clean_cache' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_clean_first' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'cmake_force_configure' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'ament_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'catkin_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_sdk_examples' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.654s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_sdk_examples' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_examples', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_examples', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk_examples', 'symlink_install': False, 'test_result_base': None}
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_target' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_clean_cache' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_clean_first' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'cmake_force_configure' from command line to 'False'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'ament_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'catkin_cmake_args' from command line to 'None'
+[0.654s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.654s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog', 'symlink_install': False, 'test_result_base': None}
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_args' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_target' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'yahboom_dog_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.655s] DEBUG:colcon.colcon_core.verb:Building package 'yahboom_dog_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/yahboom_dog_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/yahboom_dog_node', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/yahboom_dog_node', 'symlink_install': False, 'test_result_base': None}
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_args' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_target' from command line to 'None'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.655s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.656s] Level 5:colcon.colcon_core.verb:set package 'champ_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.656s] DEBUG:colcon.colcon_core.verb:Building package 'champ_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/yahboom/yahboomcar_ws/build/champ_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/yahboom/yahboomcar_ws/install/champ_bringup', 'merge_install': False, 'path': '/home/yahboom/yahboomcar_ws/src/champ/champ_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.656s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.661s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.663s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/champ/champ' with build type 'ament_cmake'
+[0.664s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/champ/champ'
+[0.669s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.670s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.671s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.685s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/champ/champ_msgs' with build type 'ament_cmake'
+[0.686s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/champ/champ_msgs'
+[0.686s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.686s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.700s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk' with build type 'ament_cmake'
+[0.702s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk'
+[0.703s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.704s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.742s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/champ/champ_description' with build type 'ament_cmake'
+[0.742s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/champ/champ_description'
+[0.743s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.744s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.806s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ -- -j4 -l4
+[0.832s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_msgs -- -j4 -l4
+[0.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk -- -j4 -l4
+[0.860s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_description -- -j4 -l4
+[1.042s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_description -- -j4 -l4
+[1.100s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ -- -j4 -l4
+[1.330s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk -- -j4 -l4
+[1.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ
+[1.469s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_description
+[1.482s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ)
+[1.489s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ' for CMake module files
+[1.490s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ' for CMake config files
+[1.491s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ', 'cmake_prefix_path')
+[1.492s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.ps1'
+[1.495s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ
+[1.496s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.dsv'
+[1.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.sh'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/bin'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/lib/pkgconfig/champ.pc'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/lib/python3.10/site-packages'
+[1.498s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/bin'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.ps1'
+[1.501s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.dsv'
+[1.503s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.sh'
+[1.505s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.bash'
+[1.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.zsh'
+[1.519s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ/share/colcon-core/packages/champ)
+[1.529s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_description)
+[1.529s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description' for CMake module files
+[1.530s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description' for CMake config files
+[1.530s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_description', 'cmake_prefix_path')
+[1.530s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.ps1'
+[1.531s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.dsv'
+[1.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.sh'
+[1.531s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/bin'
+[1.531s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/lib/pkgconfig/champ_description.pc'
+[1.532s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/lib/python3.10/site-packages'
+[1.532s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/bin'
+[1.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.ps1'
+[1.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_description
+[1.537s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.dsv'
+[1.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.sh'
+[1.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.bash'
+[1.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.zsh'
+[1.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_description/share/colcon-core/packages/champ_description)
+[1.781s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ)
+[1.782s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ' for CMake module files
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ' for CMake config files
+[1.784s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ', 'cmake_prefix_path')
+[1.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.ps1'
+[1.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.dsv'
+[1.789s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ/share/champ/hook/cmake_prefix_path.sh'
+[1.790s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/bin'
+[1.791s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/lib/pkgconfig/champ.pc'
+[1.791s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/lib/python3.10/site-packages'
+[1.791s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ/bin'
+[1.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.ps1'
+[1.793s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.dsv'
+[1.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.sh'
+[1.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.bash'
+[1.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ/share/champ/package.zsh'
+[1.801s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ/share/colcon-core/packages/champ)
+[1.802s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_description)
+[1.804s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description' for CMake module files
+[1.804s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description' for CMake config files
+[1.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_description', 'cmake_prefix_path')
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.ps1'
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.dsv'
+[1.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/hook/cmake_prefix_path.sh'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/bin'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/lib/pkgconfig/champ_description.pc'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/lib/python3.10/site-packages'
+[1.807s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_description/bin'
+[1.807s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.ps1'
+[1.808s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.dsv'
+[1.812s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.sh'
+[1.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.bash'
+[1.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_description/share/champ_description/package.zsh'
+[1.813s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_description/share/colcon-core/packages/champ_description)
+[1.814s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces' with build type 'ament_cmake'
+[1.814s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_DynamixelSDK/dynamixel_sdk_custom_interfaces'
+[1.814s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.815s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.844s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_bringup' with build type 'ament_cmake'
+[1.845s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_bringup'
+[1.846s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.848s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.889s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk
+[1.904s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces -- -j4 -l4
+[1.956s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup -- -j4 -l4
+[1.971s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_sdk)
+[1.972s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk' for CMake module files
+[1.975s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk
+[1.976s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk' for CMake config files
+[1.981s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk', 'cmake_prefix_path')
+[1.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.ps1'
+[1.982s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.dsv'
+[1.985s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.sh'
+[1.987s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib'
+[1.987s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk', 'ld_library_path_lib')
+[1.988s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.ps1'
+[1.989s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.dsv'
+[2.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.sh'
+[2.022s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/bin'
+[2.022s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib/pkgconfig/dynamixel_sdk.pc'
+[2.022s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib/python3.10/site-packages'
+[2.022s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/bin'
+[2.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.ps1'
+[2.026s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.dsv'
+[2.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.sh'
+[2.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.bash'
+[2.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.zsh'
+[2.030s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/colcon-core/packages/dynamixel_sdk)
+[2.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup -- -j4 -l4
+[2.444s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_msgs -- -j4 -l4
+[2.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup
+[2.686s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_bringup)
+[2.687s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup' for CMake module files
+[2.688s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_bringup
+[2.689s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup' for CMake config files
+[2.690s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_bringup', 'cmake_prefix_path')
+[2.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.ps1'
+[2.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.dsv'
+[2.693s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.sh'
+[2.695s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/bin'
+[2.696s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/lib/pkgconfig/yahboom_dog_bringup.pc'
+[2.696s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/lib/python3.10/site-packages'
+[2.696s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/bin'
+[2.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.ps1'
+[2.697s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.dsv'
+[2.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.sh'
+[2.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.bash'
+[2.699s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.zsh'
+[2.701s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/colcon-core/packages/yahboom_dog_bringup)
+[2.877s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_sdk)
+[2.878s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk' for CMake module files
+[2.878s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk' for CMake config files
+[2.878s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk', 'cmake_prefix_path')
+[2.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.ps1'
+[2.879s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.dsv'
+[2.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/cmake_prefix_path.sh'
+[2.880s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib'
+[2.881s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk', 'ld_library_path_lib')
+[2.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.ps1'
+[2.881s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.dsv'
+[2.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/hook/ld_library_path_lib.sh'
+[2.883s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/bin'
+[2.883s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib/pkgconfig/dynamixel_sdk.pc'
+[2.883s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/lib/python3.10/site-packages'
+[2.884s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/bin'
+[2.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.ps1'
+[2.887s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.dsv'
+[2.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.sh'
+[2.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.bash'
+[2.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.zsh'
+[2.892s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/dynamixel_sdk/share/colcon-core/packages/dynamixel_sdk)
+[2.899s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs' with build type 'ament_cmake'
+[2.900s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs'
+[2.901s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.903s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.971s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_bringup)
+[2.972s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup' for CMake module files
+[2.972s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup' for CMake config files
+[2.973s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_bringup', 'cmake_prefix_path')
+[2.973s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.ps1'
+[2.975s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.dsv'
+[2.976s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/hook/cmake_prefix_path.sh'
+[2.981s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/bin'
+[2.981s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/lib/pkgconfig/yahboom_dog_bringup.pc'
+[2.981s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/lib/python3.10/site-packages'
+[2.982s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/bin'
+[2.983s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.ps1'
+[2.986s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.dsv'
+[2.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.sh'
+[2.991s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.bash'
+[2.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/yahboom_dog_bringup/package.zsh'
+[2.994s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_bringup/share/colcon-core/packages/yahboom_dog_bringup)
+[2.996s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/champ/champ_config' with build type 'ament_cmake'
+[2.997s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/champ/champ_config'
+[2.997s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.998s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.066s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs -- -j4 -l4
+[3.081s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_config -- -j4 -l4
+[3.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_config -- -j4 -l4
+[3.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces -- -j4 -l4
+[3.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_config
+[3.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_config)
+[3.829s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config' for CMake module files
+[3.831s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config' for CMake config files
+[3.831s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_config', 'cmake_prefix_path')
+[3.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.ps1'
+[3.833s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.dsv'
+[3.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.sh'
+[3.837s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_config
+[3.839s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/bin'
+[3.839s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/lib/pkgconfig/champ_config.pc'
+[3.840s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/lib/python3.10/site-packages'
+[3.840s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/bin'
+[3.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.ps1'
+[3.842s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.dsv'
+[3.849s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.sh'
+[3.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.bash'
+[3.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.zsh'
+[3.857s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_config/share/colcon-core/packages/champ_config)
+[4.081s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_config)
+[4.081s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config' for CMake module files
+[4.082s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config' for CMake config files
+[4.083s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_config', 'cmake_prefix_path')
+[4.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.ps1'
+[4.087s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.dsv'
+[4.088s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/hook/cmake_prefix_path.sh'
+[4.089s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/bin'
+[4.090s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/lib/pkgconfig/champ_config.pc'
+[4.090s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/lib/python3.10/site-packages'
+[4.090s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_config/bin'
+[4.090s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.ps1'
+[4.091s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.dsv'
+[4.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.sh'
+[4.098s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.bash'
+[4.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_config/share/champ_config/package.zsh'
+[4.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_config/share/colcon-core/packages/champ_config)
+[4.111s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/champ/champ_navigation' with build type 'ament_cmake'
+[4.112s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/champ/champ_navigation'
+[4.112s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.113s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_navigation -- -j4 -l4
+[4.499s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_navigation -- -j4 -l4
+[4.675s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_navigation
+[4.726s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_navigation)
+[4.729s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation' for CMake module files
+[4.729s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_navigation
+[4.730s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation' for CMake config files
+[4.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_navigation', 'cmake_prefix_path')
+[4.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.ps1'
+[4.732s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.dsv'
+[4.734s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.sh'
+[4.738s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/bin'
+[4.738s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/lib/pkgconfig/champ_navigation.pc'
+[4.738s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/lib/python3.10/site-packages'
+[4.738s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/bin'
+[4.739s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.ps1'
+[4.740s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.dsv'
+[4.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.sh'
+[4.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.bash'
+[4.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.zsh'
+[4.743s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_navigation/share/colcon-core/packages/champ_navigation)
+[4.776s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs -- -j4 -l4
+[4.812s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces
+[5.028s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_navigation)
+[5.029s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation' for CMake module files
+[5.030s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation' for CMake config files
+[5.030s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_navigation', 'cmake_prefix_path')
+[5.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.ps1'
+[5.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.dsv'
+[5.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/hook/cmake_prefix_path.sh'
+[5.038s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/bin'
+[5.038s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/lib/pkgconfig/champ_navigation.pc'
+[5.039s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/lib/python3.10/site-packages'
+[5.039s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_navigation/bin'
+[5.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.ps1'
+[5.041s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.dsv'
+[5.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.sh'
+[5.045s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.bash'
+[5.056s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_navigation/share/champ_navigation/package.zsh'
+[5.058s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_navigation/share/colcon-core/packages/champ_navigation)
+[5.063s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_cartograph' with build type 'ament_cmake'
+[5.063s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_cartograph'
+[5.063s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.063s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.141s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_sdk_custom_interfaces)
+[5.143s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces' for CMake module files
+[5.146s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/dynamixel_sdk_custom_interfaces
+[5.148s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces' for CMake config files
+[5.150s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk_custom_interfaces', 'cmake_prefix_path')
+[5.151s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.ps1'
+[5.154s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.dsv'
+[5.155s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.sh'
+[5.157s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib'
+[5.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk_custom_interfaces', 'ld_library_path_lib')
+[5.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.ps1'
+[5.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.dsv'
+[5.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.sh'
+[5.164s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/bin'
+[5.165s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib/pkgconfig/dynamixel_sdk_custom_interfaces.pc'
+[5.165s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib/python3.10/site-packages'
+[5.166s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/bin'
+[5.169s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.ps1'
+[5.173s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.dsv'
+[5.174s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.sh'
+[5.176s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.bash'
+[5.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.zsh'
+[5.181s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/colcon-core/packages/dynamixel_sdk_custom_interfaces)
+[5.196s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer -- -j4 -l4
+[5.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer -- -j4 -l4
+[5.639s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer
+[5.702s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_cartographer)
+[5.705s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer' for CMake module files
+[5.708s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_cartographer
+[5.708s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer' for CMake config files
+[5.709s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_cartographer', 'cmake_prefix_path')
+[5.709s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.ps1'
+[5.710s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.dsv'
+[5.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.sh'
+[5.711s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/bin'
+[5.711s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/lib/pkgconfig/yahboom_dog_cartographer.pc'
+[5.711s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/lib/python3.10/site-packages'
+[5.712s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/bin'
+[5.712s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.ps1'
+[5.714s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.dsv'
+[5.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.sh'
+[5.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.bash'
+[5.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.zsh'
+[5.715s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/colcon-core/packages/yahboom_dog_cartographer)
+[5.927s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_cartographer)
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer' for CMake module files
+[5.928s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer' for CMake config files
+[5.928s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_cartographer', 'cmake_prefix_path')
+[5.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.ps1'
+[5.930s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.dsv'
+[5.930s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/hook/cmake_prefix_path.sh'
+[5.931s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/bin'
+[5.931s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/lib/pkgconfig/yahboom_dog_cartographer.pc'
+[5.931s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/lib/python3.10/site-packages'
+[5.931s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/bin'
+[5.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.ps1'
+[5.935s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.dsv'
+[5.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.sh'
+[5.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.bash'
+[5.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/yahboom_dog_cartographer/package.zsh'
+[5.940s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_cartographer/share/colcon-core/packages/yahboom_dog_cartographer)
+[5.942s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example' with build type 'ament_python'
+[5.943s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_example', 'ament_prefix_path')
+[5.944s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/share/yahboom_dog_example/hook/ament_prefix_path.ps1'
+[5.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/share/yahboom_dog_example/hook/ament_prefix_path.dsv'
+[5.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_example/share/yahboom_dog_example/hook/ament_prefix_path.sh'
+[5.947s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.947s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.568s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'yahboom_dog_example' doesn't explicitly install a marker in the package index (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[6.570s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'yahboom_dog_example' doesn't explicitly install the 'package.xml' file (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[6.571s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_example'
+[6.571s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.571s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.597s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_sdk_custom_interfaces)
+[6.598s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces' for CMake module files
+[6.600s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces' for CMake config files
+[6.602s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk_custom_interfaces', 'cmake_prefix_path')
+[6.604s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.ps1'
+[6.605s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.dsv'
+[6.606s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/cmake_prefix_path.sh'
+[6.607s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib'
+[6.607s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_sdk_custom_interfaces', 'ld_library_path_lib')
+[6.607s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.ps1'
+[6.608s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.dsv'
+[6.608s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/hook/ld_library_path_lib.sh'
+[6.610s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/bin'
+[6.610s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib/pkgconfig/dynamixel_sdk_custom_interfaces.pc'
+[6.611s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/lib/python3.10/site-packages'
+[6.612s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/bin'
+[6.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.ps1'
+[6.614s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.dsv'
+[6.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.sh'
+[6.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.bash'
+[6.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/package.zsh'
+[6.620s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/dynamixel_sdk_custom_interfaces/share/colcon-core/packages/dynamixel_sdk_custom_interfaces)
+[6.627s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_msgs
+[6.628s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_nav' with build type 'ament_cmake'
+[6.628s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_nav'
+[6.629s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.629s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.678s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_nav -- -j4 -l4
+[6.728s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs
+[6.843s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(champ_msgs)
+[6.844s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs' for CMake module files
+[6.847s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs' for CMake config files
+[6.850s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_msgs', 'cmake_prefix_path')
+[6.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/cmake_prefix_path.ps1'
+[6.853s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/cmake_prefix_path.dsv'
+[6.854s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/cmake_prefix_path.sh'
+[6.861s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_msgs
+[6.862s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs/lib'
+[6.863s] Level 1:colcon.colcon_core.shell:create_environment_hook('champ_msgs', 'ld_library_path_lib')
+[6.864s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/ld_library_path_lib.ps1'
+[6.866s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/ld_library_path_lib.dsv'
+[6.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/hook/ld_library_path_lib.sh'
+[6.874s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs/bin'
+[6.875s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs/lib/pkgconfig/champ_msgs.pc'
+[6.876s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs/lib/python3.10/site-packages'
+[6.878s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/champ_msgs/bin'
+[6.879s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.ps1'
+[6.880s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.dsv'
+[6.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.sh'
+[6.887s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.bash'
+[6.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.zsh'
+[6.893s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/champ_msgs/share/colcon-core/packages/champ_msgs)
+[6.905s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/yahboom_dog_nav -- -j4 -l4
+[7.013s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_msgs)
+[7.013s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs' for CMake module files
+[7.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs
+[7.023s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs' for CMake config files
+[7.026s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_msgs', 'cmake_prefix_path')
+[7.027s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/cmake_prefix_path.ps1'
+[7.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/cmake_prefix_path.dsv'
+[7.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/cmake_prefix_path.sh'
+[7.039s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/lib'
+[7.039s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_msgs', 'ld_library_path_lib')
+[7.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/ld_library_path_lib.ps1'
+[7.041s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/ld_library_path_lib.dsv'
+[7.042s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/hook/ld_library_path_lib.sh'
+[7.043s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/bin'
+[7.043s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/lib/pkgconfig/yahboom_dog_msgs.pc'
+[7.043s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/lib/python3.10/site-packages'
+[7.044s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/bin'
+[7.044s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/package.ps1'
+[7.046s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/package.dsv'
+[7.051s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/package.sh'
+[7.054s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/package.bash'
+[7.055s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/yahboom_dog_msgs/package.zsh'
+[7.056s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/share/colcon-core/packages/yahboom_dog_msgs)
+[7.081s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_nav
+[7.133s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_nav)
+[7.135s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav' for CMake module files
+[7.137s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav' for CMake config files
+[7.138s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_nav', 'cmake_prefix_path')
+[7.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.ps1'
+[7.140s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.dsv'
+[7.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.sh'
+[7.141s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/bin'
+[7.142s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/lib/pkgconfig/yahboom_dog_nav.pc'
+[7.142s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/lib/python3.10/site-packages'
+[7.143s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/bin'
+[7.144s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.ps1'
+[7.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/yahboom/yahboomcar_ws/build/yahboom_dog_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/yahboom_dog_nav
+[7.147s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.dsv'
+[7.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.sh'
+[7.149s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.bash'
+[7.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.zsh'
+[7.152s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/colcon-core/packages/yahboom_dog_nav)
+[7.358s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yahboom_dog_nav)
+[7.359s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav' for CMake module files
+[7.360s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav' for CMake config files
+[7.362s] Level 1:colcon.colcon_core.shell:create_environment_hook('yahboom_dog_nav', 'cmake_prefix_path')
+[7.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.ps1'
+[7.364s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.dsv'
+[7.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/hook/cmake_prefix_path.sh'
+[7.374s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/bin'
+[7.374s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/lib/pkgconfig/yahboom_dog_nav.pc'
+[7.375s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/lib/python3.10/site-packages'
+[7.376s] Level 1:colcon.colcon_core.environment:checking '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/bin'
+[7.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.ps1'
+[7.384s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.dsv'
+[7.388s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.sh'
+[7.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.bash'
+[7.394s] INFO:colcon.colcon_core.shell:Creating package script '/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/yahboom_dog_nav/package.zsh'
+[7.395s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/yahboom/yahboomcar_ws/install/yahboom_dog_nav/share/colcon-core/packages/yahboom_dog_nav)
+[7.397s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_navigation2' with build type 'ament_cmake'
+[7.398s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/yahboom/yahboomcar_ws/src/yahboom_dog_navigation2'
+[7.399s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.399s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.513s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[7.516s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[7.717s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[7.719s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.721s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.721s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.747s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.747s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.747s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.777s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.778s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yahboom/yahboomcar_ws/install/local_setup.ps1'
+[7.780s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yahboom/yahboomcar_ws/install/_local_setup_util_ps1.py'
+[7.781s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yahboom/yahboomcar_ws/install/setup.ps1'
+[7.795s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yahboom/yahboomcar_ws/install/local_setup.sh'
+[7.796s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/yahboom/yahboomcar_ws/install/_local_setup_util_sh.py'
+[7.797s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yahboom/yahboomcar_ws/install/setup.sh'
+[7.806s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yahboom/yahboomcar_ws/install/local_setup.bash'
+[7.807s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yahboom/yahboomcar_ws/install/setup.bash'
+[7.824s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/yahboom/yahboomcar_ws/install/local_setup.zsh'
+[7.825s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/yahboom/yahboomcar_ws/install/setup.zsh'

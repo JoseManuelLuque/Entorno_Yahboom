@@ -1,0 +1,11 @@
+{
+  "package_name": "yahboom_dog_msgs",
+  "non_idl_tuples": [
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:msg/SensorState.msg",
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:msg/Sound.msg",
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:msg/VersionInfo.msg",
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:srv/Sound.srv",
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:srv/Dqn.srv",
+    "/home/yahboom/yahboomcar_ws/src/yahboom_dog_msgs:action/Patrol.action"
+  ]
+}

@@ -1,0 +1,28 @@
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_node_lib[0m
+[ 85%] Built target yahboom_dog_node_lib
+[ 92%] [32mBuilding CXX object CMakeFiles/turtlebot3_ros.dir/src/node_main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable turtlebot3_ros[0m
+[100%] Built target turtlebot3_ros
+-- Install configuration: ""
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/burger.yaml
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/waffle_pi.yaml
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/param/waffle.yaml
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/lib/yahboom_dog_node/turtlebot3_ros
+-- Set runtime path of "/home/yahboom/yahboomcar_ws/install/yahboom_dog_node/lib/yahboom_dog_node/turtlebot3_ros" to ""
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/package_run_dependencies/yahboom_dog_node
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/parent_prefix_path/yahboom_dog_node
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/ament_prefix_path.sh
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/ament_prefix_path.dsv
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/path.sh
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/environment/path.dsv
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.bash
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.sh
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.zsh
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/local_setup.dsv
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/package.dsv
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/ament_index/resource_index/packages/yahboom_dog_node
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/yahboom_dog_nodeConfig.cmake
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/cmake/yahboom_dog_nodeConfig-version.cmake
+-- Installing: /home/yahboom/yahboomcar_ws/install/yahboom_dog_node/share/yahboom_dog_node/package.xml

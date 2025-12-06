@@ -1,0 +1,51 @@
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_node_lib[0m
+[  7%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/sensor_state.cpp.o[0m
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:[m[K In member function ‘[01m[Kvirtual void robotis::turtlebot3::sensors::SensorState::publish(const rclcpp::Time&, std::shared_ptr<robotis::turtlebot3::DynamixelSDKWrapper>&)[m[K’:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kturtlebot3_msgs[m[K’ was not declared in this scope
+   49 |   auto msg = std::make_unique<[01;31m[Kturtlebot3_msgs[m[K::msg::SensorState>();
+      |                               [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:19:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   49 |   auto msg = std::[01;31m[Kmake_unique<turtlebot3_msgs::msg::SensorState>[m[K();
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_unique<<expression error> >()[m[K’
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:961:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...)[m[K’
+  961 |     [01;36m[Kmake_unique[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:961:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:967:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> typename std::_MakeUniq<_Tp>::__array std::make_unique(std::size_t)[m[K’
+  967 |     [01;36m[Kmake_unique[m[K(size_t __num)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:967:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:973:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__invalid_type std::make_unique(_Args&& ...)[m[K’ (deleted)
+  973 |     [01;36m[Kmake_unique[m[K(_Args&&...) = delete;
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:973:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+gmake[2]: *** [CMakeFiles/yahboom_dog_node_lib.dir/build.make:216: CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/sensor_state.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/yahboom_dog_node_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

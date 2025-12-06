@@ -1,0 +1,6 @@
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:msg/SensorState.idl
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:msg/Sound.idl
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:msg/VersionInfo.idl
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:srv/Sound.idl
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:srv/Dqn.idl
+/home/yahboom/yahboomcar_ws/build/yahboom_dog_msgs/rosidl_adapter/yahboom_dog_msgs:action/Patrol.idl

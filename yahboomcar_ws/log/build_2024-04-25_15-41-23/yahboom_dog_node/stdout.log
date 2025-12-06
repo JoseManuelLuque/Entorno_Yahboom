@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_node_lib[0m
+[  7%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/sensor_state.cpp.o[0m
+[ 14%] [32m[1mLinking CXX static library libyahboom_dog_node_lib.a[0m
+[ 85%] Built target yahboom_dog_node_lib
+[ 92%] [32mBuilding CXX object CMakeFiles/turtlebot3_ros.dir/src/node_main.cpp.o[0m

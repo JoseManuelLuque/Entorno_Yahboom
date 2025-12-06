@@ -1,0 +1,116 @@
+[35m[1mConsolidate compiler generated dependencies of target yahboom_dog_node_lib[0m
+[  7%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/joint_state.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/devices/sound.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/turtlebot3.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/sensor_state.cpp.o[0m
+In file included from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kturtlebot3_msgs[m[K’ was not declared in this scope; did you mean ‘[01m[Kturtlebot3[m[K’?
+   50 |   rclcpp::Publisher<[01;31m[Kturtlebot3_msgs[m[K::msg::SensorState>::SharedPtr pub_;
+      |                     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                     [32m[Kturtlebot3[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:54:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState[01;31m[K>[m[K::SharedPtr pub_;
+      |                                                      [01;31m[K^[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState>::[01;31m[KSharedPtr[m[K pub_;
+      |                                                         [01;31m[K^~~~~~~~~[m[K
+      |                                                                  [32m[K;[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ does not name a type
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState>::SharedPtr [01;31m[Kpub_[m[K;
+      |                                                                   [01;31m[K^~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:[m[K In constructor ‘[01m[Krobotis::turtlebot3::sensors::SensorState::SensorState(std::shared_ptr<rclcpp::Node>&, const string&, const uint8_t&, const uint8_t&, const uint8_t&, const uint8_t&, const uint8_t&)[m[K’:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:40:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope
+   40 |   [01;31m[Kpub_[m[K = nh->create_publisher<turtlebot3_msgs::msg::SensorState>(topic_name, this->qos_);
+      |   [01;31m[K^~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:40:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kturtlebot3_msgs[m[K’ was not declared in this scope
+   40 |   pub_ = nh->create_publisher<[01;31m[Kturtlebot3_msgs[m[K::msg::SensorState>(topic_name, this->qos_);
+      |                               [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:40:14:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   40 |   pub_ = nh->[01;31m[Kcreate_publisher<turtlebot3_msgs::msg::SensorState>[m[K(topic_name, this->qos_);
+      |              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:40:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_publisher<<expression error> >(const string&, rclcpp::QoS&)[m[K’
+   40 |   pub_ = [01;31m[Knh->create_publisher<turtlebot3_msgs::msg::SensorState>(topic_name, this->qos_)[m[K;
+      |          [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensors.hpp:24[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:25[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  195 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:40:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   40 |   pub_ = [01;31m[Knh->create_publisher<turtlebot3_msgs::msg::SensorState>(topic_name, this->qos_)[m[K;
+      |          [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:[m[K In member function ‘[01m[Kvirtual void robotis::turtlebot3::sensors::SensorState::publish(const rclcpp::Time&, std::shared_ptr<robotis::turtlebot3::DynamixelSDKWrapper>&)[m[K’:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kturtlebot3_msgs[m[K’ was not declared in this scope
+   49 |   auto msg = std::make_unique<[01;31m[Kturtlebot3_msgs[m[K::msg::SensorState>();
+      |                               [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:19:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   49 |   auto msg = std::[01;31m[Kmake_unique<turtlebot3_msgs::msg::SensorState>[m[K();
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_unique<<expression error> >()[m[K’
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:961:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...)[m[K’
+  961 |     [01;36m[Kmake_unique[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:961:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:967:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> typename std::_MakeUniq<_Tp>::__array std::make_unique(std::size_t)[m[K’
+  967 |     [01;36m[Kmake_unique[m[K(size_t __num)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:967:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/detail/sensor_state__struct.hpp:10[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/install/yahboom_dog_msgs/include/yahboom_dog_msgs/yahboom_dog_msgs/msg/sensor_state.hpp:7[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:20[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:17[m[K:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:973:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__invalid_type std::make_unique(_Args&& ...)[m[K’ (deleted)
+  973 |     [01;36m[Kmake_unique[m[K(_Args&&...) = delete;
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:973:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:49:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   49 |   auto msg = [01;31m[Kstd::make_unique<turtlebot3_msgs::msg::SensorState>()[m[K;
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/sensors/sensor_state.cpp:133:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope
+  133 |   [01;31m[Kpub_[m[K->publish(std::move(msg));
+      |   [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/yahboom_dog_node_lib.dir/build.make:216: CMakeFiles/yahboom_dog_node_lib.dir/src/sensors/sensor_state.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/turtlebot3.hpp:49[m[K,
+                 from [01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/src/turtlebot3.cpp:17[m[K:
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kturtlebot3_msgs[m[K’ was not declared in this scope; did you mean ‘[01m[Kturtlebot3[m[K’?
+   50 |   rclcpp::Publisher<[01;31m[Kturtlebot3_msgs[m[K::msg::SensorState>::SharedPtr pub_;
+      |                     [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                     [32m[Kturtlebot3[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:54:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState[01;31m[K>[m[K::SharedPtr pub_;
+      |                                                      [01;31m[K^[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:57:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState>::[01;31m[KSharedPtr[m[K pub_;
+      |                                                         [01;31m[K^~~~~~~~~[m[K
+      |                                                                  [32m[K;[m[K
+[01m[K/home/yahboom/yahboomcar_ws/src/yahboom_dog_node/include/yahboom_dog_node/sensors/sensor_state.hpp:50:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ does not name a type
+   50 |   rclcpp::Publisher<turtlebot3_msgs::msg::SensorState>::SharedPtr [01;31m[Kpub_[m[K;
+      |                                                                   [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/yahboom_dog_node_lib.dir/build.make:160: CMakeFiles/yahboom_dog_node_lib.dir/src/turtlebot3.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/yahboom_dog_node_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

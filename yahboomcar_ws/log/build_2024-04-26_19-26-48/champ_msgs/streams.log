@@ -1,0 +1,294 @@
+[0.145s] Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_msgs -- -j4 -l4
+[0.424s] [  1%] Built target champ_msgs__cpp
+[0.456s] [ 12%] Built target champ_msgs__rosidl_generator_c
+[0.467s] [ 12%] Built target ament_cmake_python_copy_champ_msgs
+[0.591s] [ 24%] Built target champ_msgs__rosidl_typesupport_fastrtps_cpp
+[0.606s] [ 35%] Built target champ_msgs__rosidl_typesupport_fastrtps_c
+[0.651s] [ 47%] Built target champ_msgs__rosidl_typesupport_cpp
+[0.735s] [ 58%] Built target champ_msgs__rosidl_typesupport_c
+[0.756s] [ 70%] Built target champ_msgs__rosidl_typesupport_introspection_cpp
+[0.826s] [ 82%] Built target champ_msgs__rosidl_typesupport_introspection_c
+[0.996s] [ 82%] Built target champ_msgs
+[1.111s] [ 83%] Built target champ_msgs__py
+[1.269s] [ 93%] Built target champ_msgs__rosidl_generator_py
+[1.450s] [ 95%] Built target champ_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.475s] [ 97%] Built target champ_msgs__rosidl_typesupport_c__pyext
+[1.558s] running egg_info
+[1.558s] writing champ_msgs.egg-info/PKG-INFO
+[1.559s] writing dependency_links to champ_msgs.egg-info/dependency_links.txt
+[1.559s] writing top-level names to champ_msgs.egg-info/top_level.txt
+[1.563s] [100%] Built target champ_msgs__rosidl_typesupport_introspection_c__pyext
+[1.579s] reading manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[1.581s] writing manifest file 'champ_msgs.egg-info/SOURCES.txt'
+[1.708s] [100%] Built target ament_cmake_python_build_champ_msgs_egg
+[1.756s] Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/yahboomcar_ws/build/champ_msgs -- -j4 -l4
+[5.940s] Invoking command in '/home/yahboom/yahboomcar_ws/build/champ_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_msgs
+[5.992s] -- Install configuration: ""
+[5.993s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/ament_index/resource_index/rosidl_interfaces/champ_msgs
+[5.995s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[5.999s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.h
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__functions.h
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.h
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__functions.c
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__functions.h
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__functions.c
+[6.000s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__functions.c
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__functions.c
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__functions.c
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__functions.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.h
+[6.001s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__functions.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__functions.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__functions.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__functions.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__functions.c
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__functions.c
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__functions.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__functions.c
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__functions.c
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.h
+[6.002s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__functions.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_generator_c__visibility_control.h
+[6.003s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.h
+[6.005s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.h
+[6.005s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.h
+[6.006s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/library_path.sh
+[6.006s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/library_path.dsv
+[6.006s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_c.so
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_c.h
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_c.h
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_c.h
+[6.007s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_c.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_c.so
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.c
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.c
+[6.008s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.c
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_c.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_c.so
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_c.so
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.009s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/imu.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__traits.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__builder.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__struct.hpp
+[6.010s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__struct.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__builder.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__builder.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__traits.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__traits.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__struct.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__builder.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/velocities.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/joints.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/contacts_stamped.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pose.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point_array.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/pid.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/point.hpp
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.011s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_fastrtps_cpp.hpp
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_fastrtps_cpp.hpp
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_fastrtps_cpp.hpp
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_fastrtps_cpp.hpp
+[6.012s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[6.013s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_fastrtps_cpp.hpp
+[6.013s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/dds_fastrtps
+[6.013s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_fastrtps_cpp.hpp
+[6.033s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_fastrtps_cpp.hpp
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_fastrtps_cpp.so
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__type_support.cpp
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp
+[6.034s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pose__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/imu__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__rosidl_typesupport_introspection_cpp.hpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/pid__type_support.cpp
+[6.035s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/velocities__type_support.cpp
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/joints__rosidl_typesupport_introspection_cpp.hpp
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/contacts_stamped__type_support.cpp
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/include/champ_msgs/champ_msgs/msg/detail/point_array__rosidl_typesupport_introspection_cpp.hpp
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_introspection_cpp.so
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_typesupport_cpp.so
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/pythonpath.sh
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/pythonpath.dsv
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs-0.1.0-py3.10.egg-info
+[6.036s] -- Installing: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs-0.1.0-py3.10.egg-info/top_level.txt
+[6.036s] -- Installing: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs-0.1.0-py3.10.egg-info/PKG-INFO
+[6.036s] -- Installing: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs-0.1.0-py3.10.egg-info/dependency_links.txt
+[6.036s] -- Installing: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs-0.1.0-py3.10.egg-info/SOURCES.txt
+[6.036s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/__init__.py
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_c.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/_champ_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_pose_s.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_joints_s.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_imu_s.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_velocities_s.c
+[6.037s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_contacts_stamped.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_pid_s.c
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_point.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_contacts.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/__init__.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_imu.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_pid.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_pose.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_velocities.py
+[6.038s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_point_array_s.c
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_point_s.c
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_contacts_stamped_s.c
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_point_array.py
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_contacts_s.c
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg/_joints.py
+[6.039s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.040s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/libchamp_msgs__rosidl_generator_py.so
+[6.134s] Listing '/home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs'...
+[6.134s] Listing '/home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/msg'...
+[6.143s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.143s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.144s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/local/lib/python3.10/dist-packages/champ_msgs/champ_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.144s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/lib/libchamp_msgs__rosidl_generator_py.so
+[6.144s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Velocities.idl
+[6.144s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/PID.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Imu.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Point.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/PointArray.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Joints.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Contacts.idl
+[6.145s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.idl
+[6.146s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Pose.idl
+[6.146s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Velocities.msg
+[6.146s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/PID.msg
+[6.146s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Imu.msg
+[6.148s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Point.msg
+[6.148s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/PointArray.msg
+[6.149s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Joints.msg
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Contacts.msg
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/ContactsStamped.msg
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/msg/Pose.msg
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/ament_index/resource_index/package_run_dependencies/champ_msgs
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/ament_index/resource_index/parent_prefix_path/champ_msgs
+[6.150s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.sh
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/ament_prefix_path.dsv
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/path.sh
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/environment/path.dsv
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/local_setup.bash
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/local_setup.sh
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/local_setup.zsh
+[6.151s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/local_setup.dsv
+[6.151s] -- Installing: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.dsv
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/ament_index/resource_index/packages/champ_msgs
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cExport-noconfig.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport.cmake
+[6.152s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_cppExport.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/export_champ_msgs__rosidl_generator_pyExport-noconfig.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake-extras.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[6.153s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.154s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.154s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig.cmake
+[6.154s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/cmake/champ_msgsConfig-version.cmake
+[6.154s] -- Up-to-date: /home/yahboom/yahboomcar_ws/install/champ_msgs/share/champ_msgs/package.xml
+[6.173s] Invoked command in '/home/yahboom/yahboomcar_ws/build/champ_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboomcar_nav:/home/yahboom/cartoros2/install/yahboomcar_ctrl:/home/yahboom/cartoros2/install/yahboom_visual:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/nav2_simple_commander:/home/yahboom/cartoros2/install/nav2_gazebo_spawner:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/home/yahboom/yahboomcar_ws/install/yahboom_dog_example:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/yahboomcar_ws/build/champ_msgs
